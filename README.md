@@ -1,6 +1,6 @@
 # flutter_application_2
 
-A new Flutter project.
+Scientific Calculator UI & Business with Dart&Flutter
 
 ## Getting Started
 
